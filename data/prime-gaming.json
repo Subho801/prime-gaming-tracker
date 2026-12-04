@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T13:59:55.940195+00:00",
-  "count": 9,
+  "updatedAt": "2026-12-04T09:20:58.575415+00:00",
+  "count": 11,
   "items": [
     {
       "title": "Arcadia Fallen",
@@ -9,6 +9,15 @@
       "url": "https://isthereanydeal.com/subscriptions/1-prime-gaming/",
       "image": "https://assets.isthereanydeal.com/018d937f-3a49-7176-a573-3ec12ec20828/banner600.jpg?t=1787601061",
       "leaving": "28 Dec 2026",
+      "source": "IsThereAnyDeal"
+    },
+    {
+      "title": "Bloodshed",
+      "platform": "Epic",
+      "status": "claimable",
+      "url": "https://isthereanydeal.com/subscriptions/1-prime-gaming/",
+      "image": "https://assets.isthereanydeal.com/01926c60-a66b-71ed-a68b-daf24cbcdca6/banner600.jpg?t=1796118065",
+      "leaving": "06 Jan 2027",
       "source": "IsThereAnyDeal"
     },
     {
@@ -63,6 +72,15 @@
       "url": "https://isthereanydeal.com/subscriptions/1-prime-gaming/",
       "image": "https://assets.isthereanydeal.com/018d937f-6fbd-718b-b101-ea26b95f6bca/banner600.jpg?t=1787767514",
       "leaving": "08 Jan 2027",
+      "source": "IsThereAnyDeal"
+    },
+    {
+      "title": "Warhammer 40,000: Space Marine Master Crafted Edition",
+      "platform": "Epic",
+      "status": "claimable",
+      "url": "https://isthereanydeal.com/subscriptions/1-prime-gaming/",
+      "image": "https://assets.isthereanydeal.com/0196f8ec-148f-72ae-b736-3c769e1626d1/banner600.jpg?t=1787252742",
+      "leaving": "06 Jan 2027",
       "source": "IsThereAnyDeal"
     },
     {
