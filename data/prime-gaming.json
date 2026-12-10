@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T19:32:17.084672+00:00",
-  "count": 11,
+  "updatedAt": "2026-12-10T11:49:06.752817+00:00",
+  "count": 9,
   "items": [
     {
       "title": "Arcadia Fallen",
@@ -57,15 +57,6 @@
       "source": "IsThereAnyDeal"
     },
     {
-      "title": "Squirrel with a Gun",
-      "platform": "Prime Gaming",
-      "status": "claimable",
-      "url": "https://isthereanydeal.com/subscriptions/1-prime-gaming/",
-      "image": "https://assets.isthereanydeal.com/018d937f-6ef4-71d9-84a6-4a1cee8cfafc/banner600.jpg?t=1788540628",
-      "leaving": "09 Dec 2026",
-      "source": "IsThereAnyDeal"
-    },
-    {
       "title": "Warbreeds",
       "platform": "GOG",
       "status": "claimable",
@@ -90,15 +81,6 @@
       "url": "https://isthereanydeal.com/subscriptions/1-prime-gaming/",
       "image": "https://assets.isthereanydeal.com/018d937f-47cc-7291-8feb-1d56aeb0894f/banner600.jpg?t=1786213525",
       "leaving": "23 Dec 2026",
-      "source": "IsThereAnyDeal"
-    },
-    {
-      "title": "WRC Generations - The FIA WRC Official Game",
-      "platform": "Epic",
-      "status": "claimable",
-      "url": "https://isthereanydeal.com/subscriptions/1-prime-gaming/",
-      "image": "https://assets.isthereanydeal.com/018d937f-665c-7057-b28e-4d380926168a/banner600.jpg?t=1787419245",
-      "leaving": "09 Dec 2026",
       "source": "IsThereAnyDeal"
     }
   ]
